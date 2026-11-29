@@ -17,6 +17,12 @@ Press `a` for Android emulator or scan the QR code with **Expo Go** on your phon
 
 **Windows:** If `npm install` fails with `ENOTEMPTY` under OneDrive, clone or copy the project to a local folder such as `C:\dev\Routemerge` and install there.
 
+## Install APK (GitHub Releases)
+
+Pre-built debug APKs are attached to [GitHub Releases](https://github.com/veedragon11ai/Routemerge/releases) when a version tag is pushed (`v1.0.0`, etc.). Download `app-debug.apk`, enable **Install unknown apps** on Android, and open the file.
+
+To rebuild: Actions → **Build Android APK** → **Run workflow**, or push a new `v*` tag.
+
 ## Play Store build (EAS)
 
 1. Install EAS CLI: `npm i -g eas-cli`
